@@ -1,19 +1,19 @@
 {
-  "updated_at": "29/11/2026 08:40",
-  "temp": -5.2,
-  "temp_feels": -5.2,
+  "updated_at": "29/11/2026 09:40",
+  "temp": -3.3,
+  "temp_feels": -3.3,
   "hum": 97.0,
-  "dew": -5.6,
-  "pressure": 1026.5,
+  "dew": -3.7,
+  "pressure": 1026.4,
   "wind_speed": 0.0,
   "wind_gust": 0.0,
-  "wind_dir": 129.0,
+  "wind_dir": 109.0,
   "rain_rate": 0.0,
   "rain_daily": 0.0,
   "rain_monthly": 87.1,
   "rain_yearly": 420.3,
-  "solar": 17.1,
+  "solar": 39.8,
   "uvi": 0.0,
-  "temp_in": 19.6,
-  "hum_in": 30.0
+  "temp_in": 19.9,
+  "hum_in": 29.0
 }
