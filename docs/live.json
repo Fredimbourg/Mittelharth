@@ -1,5 +1,5 @@
 {
-  "updated_at": "01/12/2026 04:40",
+  "updated_at": "01/12/2026 05:40",
   "temp": 3.3,
   "temp_feels": 3.3,
   "hum": 95.0,
@@ -14,6 +14,6 @@
   "rain_yearly": 426.2,
   "solar": 0.0,
   "uvi": 0.0,
-  "temp_in": 17.1,
+  "temp_in": 16.9,
   "hum_in": 37.0
 }
