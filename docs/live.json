@@ -1,5 +1,5 @@
 {
-  "updated_at": "08/12/2026 21:31",
+  "updated_at": "08/12/2026 21:40",
   "temp": -0.1,
   "temp_feels": -0.1,
   "hum": 92.0,
@@ -7,7 +7,7 @@
   "pressure": 1033.3,
   "wind_speed": 0.0,
   "wind_gust": 0.0,
-  "wind_dir": 124.0,
+  "wind_dir": 125.0,
   "rain_rate": 0.0,
   "rain_daily": 0.0,
   "rain_monthly": 0.2,
