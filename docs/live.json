@@ -1,5 +1,5 @@
 {
-  "updated_at": "17/12/2026 18:40",
+  "updated_at": "17/12/2026 19:40",
   "temp": 6.4,
   "temp_feels": 6.4,
   "hum": 91.0,
@@ -7,13 +7,13 @@
   "pressure": 1013.7,
   "wind_speed": 0.0,
   "wind_gust": 0.0,
-  "wind_dir": 121.0,
+  "wind_dir": 127.0,
   "rain_rate": 0.0,
   "rain_daily": 0.0,
   "rain_monthly": 15.0,
   "rain_yearly": 441.2,
   "solar": 0.0,
   "uvi": 0.0,
-  "temp_in": 19.6,
+  "temp_in": 19.8,
   "hum_in": 36.0
 }
