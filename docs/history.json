@@ -11907,18 +11907,18 @@
     "hi": 9.8,
     "lo": 5.7,
     "hum": 81.7,
-    "_hum_sum": 2042.0,
-    "_hum_n": 25,
+    "_hum_sum": 2123.0,
+    "_hum_n": 26,
     "rain": 0.0,
     "rain_rate_max": 0,
     "solar": 54.8,
     "_solar_src": "live",
     "pres": 1027.2,
-    "_pres_sum": 25680.300000000003,
-    "_pres_n": 25,
+    "_pres_sum": 26707.700000000004,
+    "_pres_n": 26,
     "wind": 1.3,
     "_wind_sum": 32.6,
-    "_wind_n": 25,
+    "_wind_n": 26,
     "wind_gust": 14.8
   }
 }
