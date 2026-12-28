@@ -1,10 +1,10 @@
 {
-  "updated_at": "28/12/2026 21:40",
-  "temp": 8.5,
-  "temp_feels": 8.5,
-  "hum": 84.0,
-  "dew": 5.9,
-  "pressure": 1025.2,
+  "updated_at": "28/12/2026 22:40",
+  "temp": 8.0,
+  "temp_feels": 8.0,
+  "hum": 83.0,
+  "dew": 5.3,
+  "pressure": 1025.4,
   "wind_speed": 0.0,
   "wind_gust": 0.0,
   "wind_dir": 133.0,
@@ -14,6 +14,6 @@
   "rain_yearly": 448.0,
   "solar": 0.0,
   "uvi": 0.0,
-  "temp_in": 20.2,
+  "temp_in": 20.1,
   "hum_in": 42.0
 }
